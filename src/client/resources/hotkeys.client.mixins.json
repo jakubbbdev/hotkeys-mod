@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "dev.jakub.client.mixin.client",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "GameOptionsAccessor",
+    "DebugHudMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
