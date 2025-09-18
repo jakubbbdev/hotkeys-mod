@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "hotkeys",
+  "version": "${version}",
+  "name": "HotKeys Toggle",
+  "description": "Keybinding to toggle sprinting and sneaking.",
+  "authors": [
+    "jakubxyz"
+  ],
+  "license": "CC0-1.0",
+  "environment": "*",
+  "entrypoints": {
+    "modmenu": [
+      "dev.jakub.client.screen.HotKeysConfigScreen"
+    ],
+    "client": [
+      "dev.jakub.client.HotKeysClient"
+    ]
+  },
+  "mixins": [
+    "hotkeys.mixins.json",
+    {
+      "config": "hotkeys.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.12",
+    "minecraft": ">=1.20",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "cloth-config": "*",
+    "modmenu": "*"
+  }
+}
